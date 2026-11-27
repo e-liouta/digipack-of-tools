@@ -129,6 +129,36 @@
 		background: var(--forest);
 	}
 
+	.nav-people {
+		display: inline-flex;
+		align-items: center;
+		gap: 8px;
+		padding: 11px 16px;
+		border: 1px solid rgba(18, 63, 55, 0.22);
+		border-radius: 999px;
+		background: var(--forest);
+		color: var(--cream);
+		transition:
+			transform 200ms ease,
+			background 200ms ease,
+			border-color 200ms ease;
+}
+
+.nav-people:hover {
+		transform: translateY(-2px);
+		border-color: var(--aqua);
+		background: #0d352f;
+}
+
+.nav-people span {
+		font-size: 0.8rem;
+		transition: transform 200ms ease;
+}
+
+.nav-people:hover span {
+		transform: translate(2px, -2px);
+}
+
 	@media (max-width: 800px) {
 		.navigation__inner {
 			position: relative;
@@ -175,5 +205,12 @@
 			padding: 16px 0;
 			border-bottom: 1px solid rgba(18, 63, 55, 0.1);
 		}
+
+		.nav-people {
+			justify-content: center;
+			width: 100%;
+			margin-top: 12px;
+			padding: 14px 18px;
+}
 	}
 </style>

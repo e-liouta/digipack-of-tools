@@ -1,9 +1,6 @@
 <script lang="ts">
 	const statistics = [
-		{
-			number: "31",
-			label: "Participants"
-		},
+
 		{
 			number: "8",
 			label: "Countries"
